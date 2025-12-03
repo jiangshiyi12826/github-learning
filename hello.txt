@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 This is my first Git file
+=======
+This isl feature A.
+>>>>>>> featurel-a
+
+Main branch change.
